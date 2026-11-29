@@ -1,0 +1,24 @@
+# raw / processed data and results are not version-controlled
+data/*
+!data/README.md
+output/
+sample_sheet_*.csv
+*_sample_sheet.csv
+/.Renviron
+/data/reference/
+*.rds
+*.RData
+*.qs
+*.h5
+*.loom
+
+# R / RStudio
+.Rhistory
+.Rproj.user/
+.RData
+.Ruserdata
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
